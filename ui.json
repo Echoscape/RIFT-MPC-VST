@@ -1,0 +1,379 @@
+{
+ "kit": {
+  "theme": "mpc-red",
+  "accent": "ff00e6ff"
+ },
+ "qlinkGroups": "rows",
+ "pages": [
+  {
+   "name": "GRAINS",
+   "controls": [
+    {
+     "param": "Grain Mix",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Density",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Density Sync",
+     "widget": "switch"
+    },
+    {
+     "param": "Density Rand",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Grains",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Size",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Size Sync",
+     "widget": "switch"
+    },
+    {
+     "param": "Size Rand",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Pitch",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Pitch Rand",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Scale",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Window",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Pan",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Pan Rand",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Reverse",
+     "widget": "switch"
+    },
+    {
+     "param": "Offset",
+     "widget": "knob",
+     "polarity": "unipolar"
+    }
+   ]
+  },
+  {
+   "name": "TIME",
+   "controls": [
+    {
+     "param": "Stretch",
+     "widget": "switch"
+    },
+    {
+     "param": "Speed",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Retrigger",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Offset Sync",
+     "widget": "switch"
+    },
+    {
+     "param": "Grain Delay",
+     "widget": "switch"
+    },
+    {
+     "param": "Delay Time",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Delay Sync",
+     "widget": "switch"
+    },
+    {
+     "param": "Feedback",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "FB Low Cut",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "FB High Cut",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Grain Mix",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Input",
+     "widget": "knob",
+     "polarity": "unipolar"
+    }
+   ]
+  },
+  {
+   "name": "FX",
+   "controls": [
+    {
+     "param": "FX1 Type",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "FX1 A",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "FX1 B",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "FX1 C",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "FX1 D",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "FX1 E",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "FX1 Mix",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "FX1 Level",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "FX2 Type",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "FX2 A",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "FX2 B",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "FX2 C",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "FX2 D",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "FX2 E",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "FX2 Mix",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "FX2 Level",
+     "widget": "knob",
+     "polarity": "unipolar"
+    }
+   ]
+  },
+  {
+   "name": "MASTER",
+   "controls": [
+    {
+     "param": "Comp",
+     "widget": "switch"
+    },
+    {
+     "param": "Comp Thresh",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Comp Ratio",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Comp Attack",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Comp Release",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Comp Makeup",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Comp Mix",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Input",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Low Cut",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "High Cut",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Dry/Wet",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Level",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Output",
+     "widget": "knob",
+     "polarity": "unipolar"
+    }
+   ]
+  },
+  {
+   "name": "MOD",
+   "controls": [
+    {
+     "param": "Macro 1",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Macro 2",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "XY Strip",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Strip Path",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Env 1 Rate",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Env 1 Sync",
+     "widget": "switch"
+    },
+    {
+     "param": "Env 1 Human",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Env 2 Rate",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Env 2 Sync",
+     "widget": "switch"
+    },
+    {
+     "param": "Env 2 Human",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Preset",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Folder",
+     "widget": "knob",
+     "polarity": "unipolar"
+    },
+    {
+     "param": "Output",
+     "widget": "knob",
+     "polarity": "unipolar"
+    }
+   ]
+  }
+ ],
+ "style": {
+  "background": "ff06050c",
+  "text": "fff1ecff",
+  "muted": "ffa99be0"
+ }
+}
