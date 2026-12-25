@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Fragment>
+  <App_State>
+    <Parameters>
+      <MKUGranulatorNode_MainEngine_DryWet unmapped_value="0.9" mapped_value="0.9"/>
+      <MKUGranulatorNode_MainEngine_Density unmapped_value="0.888889" mapped_value="16"/>
+      <MKUGranulatorNode_MainEngine_DensityRandom unmapped_value="0" mapped_value="0"/>
+      <MKUGranulatorNode_MainEngine_NumGrains unmapped_value="0.0666667" mapped_value="2"/>
+      <MKUGranulatorNode_MainEngine_GrainSize unmapped_value="0" mapped_value="1"/>
+      <MKUGranulatorNode_MainEngine_GrainSizeRandom unmapped_value="0" mapped_value="0"/>
+      <MKUGranulatorNode_MainEngine_Pitch unmapped_value="0.5" mapped_value="24"/>
+      <MKUGranulatorNode_MainEngine_PitchRandom unmapped_value="0.15" mapped_value="0.15"/>
+      <MKUGranulatorNode_MainEngine_PitchScale unmapped_value="0.5625" mapped_value="9"/>
+      <MKUGranulatorNode_MainEngine_Pan unmapped_value="0.5" mapped_value="0.5"/>
+      <MKUGranulatorNode_MainEngine_PanRandom unmapped_value="1" mapped_value="1"/>
+      <MKUGranulatorNode_MainEngine_WindowShape unmapped_value="0.3" mapped_value="0.3"/>
+      <MKUGranulatorNode_MainEngine_ReverseActive unmapped_value="0" mapped_value="0"/>
+      <MKUGranulatorNode_MainEngine_GrainOffset unmapped_value="0" mapped_value="0"/>
+      <MKUGranulatorNode_MainEngine_StretchActive unmapped_value="0" mapped_value="0"/>
+      <MKUGranulatorNode_MainEngine_StretchSpeed unmapped_value="0.5" mapped_value="0.5"/>
+      <MKUGranulatorNode_MainEngine_StretchRetriggerRate unmapped_value="0" mapped_value="0"/>
+      <MKUGranulatorNode_MainEngine_DelayActive unmapped_value="0" mapped_value="0"/>
+      <MKUGranulatorNode_MainEngine_DelayTime unmapped_value="0.611111" mapped_value="11"/>
+      <MKUGranulatorNode_MainEngine_Feedback unmapped_value="0" mapped_value="0"/>
+      <MKUGranulatorNode_MainEngine_FeedbackHighpassCutoff unmapped_value="0.25299" mapped_value="0.25299"/>
+      <MKUGranulatorNode_MainEngine_FeedbackLowpassCutoff unmapped_value="0.799357" mapped_value="0.799357"/>
+      <MKUClickableEnvelope_Envelope1_Rate unmapped_value="0.44" mapped_value="11"/>
+      <MKUClickableEnvelope_Envelope2_Rate unmapped_value="0.52" mapped_value="13"/>
+      <MKUClickableEnvelope_Envelope1_Humanize unmapped_value="0" mapped_value="0"/>
+      <MKUClickableEnvelope_Envelope2_Humanize unmapped_value="0" mapped_value="0"/>
+      <MKUMacroNode_Macro1_Macro unmapped_value="0" mapped_value="0"/>
+      <MKUMacroNode_Macro2_Macro unmapped_value="0" mapped_value="0"/>
+      <MKUInputBus_MainInput_InputGain unmapped_value="0.909091" mapped_value="0"/>
+      <MKUCompressor_MasterCompressor_Threshold unmapped_value="0.8" mapped_value="-6"/>
+      <MKUCompressor_MasterCompressor_Ratio unmapped_value="0.0555556" mapped_value="3"/>
+      <MKUCompressor_MasterCompressor_Attack unmapped_value="0.45" mapped_value="0.00186491"/>
+      <MKUCompressor_MasterCompressor_Release unmapped_value="0.35" mapped_value="0.147149"/>
+      <MKUCompressor_MasterCompressor_MakeupGain unmapped_value="0.0833333" mapped_value="2"/>
+      <MKUCompressor_MasterCompressor_WetDry unmapped_value="1" mapped_value="1"/>
+      <MKUOutputBus_MainOutput_DryWet unmapped_value="1" mapped_value="1"/>
+      <MKUOutputBus_MainOutput_OutputGain unmapped_value="0.909091" mapped_value="0"/>
+      <MKUOutputBus_MainOutput_HighpassCutoff unmapped_value="0" mapped_value="30"/>
+      <MKUOutputBus_MainOutput_LowpassCutoff unmapped_value="1" mapped_value="22000"/>
+      <MKUBitReducer_Slot1_Bits unmapped_value="0.2" mapped_value="0.2"/>
+      <MKUBitReducer_Slot1_SampleReduction unmapped_value="0.2" mapped_value="0.2"/>
+      <MKUBitReducer_Slot1_WetDry unmapped_value="0.8" mapped_value="0.8"/>
+      <MKUBitReducer_Slot1_OutputGain unmapped_value="0.909091" mapped_value="0"/>
+      <MKUStereoDelay_Slot2_Time unmapped_value="0.555556" mapped_value="0.555556"/>
+      <MKUStereoDelay_Slot2_Feedback unmapped_value="0.25" mapped_value="0.25"/>
+      <MKUStereoDelay_Slot2_LowPass unmapped_value="0.794972" mapped_value="0.794972"/>
+      <MKUStereoDelay_Slot2_HighPass unmapped_value="0.284012" mapped_value="0.284012"/>
+      <MKUStereoDelay_Slot2_Type unmapped_value="1" mapped_value="1"/>
+      <MKUStereoDelay_Slot2_DryWet unmapped_value="0.25" mapped_value="0.25"/>
+      <MKUStereoDelay_Slot2_OutputGain unmapped_value="0.909091" mapped_value="0"/>
+    </Parameters>
+    <Node_Properties>
+      <MKUGranulatorNode_MainEngine Bypassed="0" DensityCurrentMapping="1" GrainSizeCurrentMapping="1" GrainOffsetCurrentMapping="0" DelayTimeCurrentMapping="1" DryWetModAmount3="-0.5000"/>
+      <MKUClickableEnvelope_Envelope1 Bypassed="0" RateCurrentMapping="1" PointX0="0.0000" PointY0="0.0000" PointX1="0.5000" PointY1="1.0000" ControlPointX1="0.2500" ControlPointY1="0.5000" PointX2="1.0000" PointY2="0.0000" ControlPointX2="0.7500" ControlPointY2="0.5000"/>
+      <MKUClickableEnvelope_Envelope2 Bypassed="0" RateCurrentMapping="1" PointX0="0.0000" PointY0="1.0000" PointX1="0.2500" PointY1="0.0000" ControlPointX1="0.1250" ControlPointY1="0.5000" PointX2="0.5000" PointY2="1.0000" ControlPointX2="0.3750" ControlPointY2="0.5000" PointX3="0.7500" PointY3="0.0000" ControlPointX3="0.6250" ControlPointY3="0.5000" PointX4="1.0000" PointY4="1.0000" ControlPointX4="0.8750" ControlPointY4="0.5000"/>
+      <MKUCompressor_MasterCompressor Bypassed="0"/>
+    </Node_Properties>
+    <Connections>
+      <Connection SourceNode="MKUMacroNode_Macro2" SourceChannel="MacroOut" DestinationNode="MKUGranulatorNode_MainEngine" DestinationChannel="DryWetModIn3"/>
+    </Connections>
+    <Processor_Group_States>
+      <Slot1 Bypassed="0" ActiveSlot="0"/>
+      <Slot2 Bypassed="0" ActiveSlot="6"/>
+    </Processor_Group_States>
+  </App_State>
+</Fragment>

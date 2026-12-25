@@ -1,0 +1,45 @@
+{
+  "name": "Rift",
+  "manufacturer": "ECHOSCAPE",
+  "version": "2.0.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "ERft",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "file32": "VST/rift-arm32.so",
+  "file64": "VST/rift-arm64.so",
+  "description": "Rift: a granular multi-effect (pitch, stretch, freeze, grain delay, FX slots, drawn envelopes and macros) that also plays Portal presets (.xml).",
+  "author": "ECHOSCAPE",
+  "url": "https://www.thumpermusic.us/",
+  "license": "MIT",
+  "knobs": [
+    {
+      "parameter": 63,
+      "label": "Macro 1"
+    },
+    {
+      "parameter": 64,
+      "label": "Macro 2"
+    },
+    {
+      "parameter": 3,
+      "label": "Grains"
+    }
+  ],
+  "shiftKnobs": [
+    {
+      "parameter": 65,
+      "label": "XY Strip"
+    },
+    {
+      "parameter": 55,
+      "label": "Dry/Wet"
+    },
+    {
+      "parameter": 1,
+      "label": "Preset"
+    }
+  ]
+}
